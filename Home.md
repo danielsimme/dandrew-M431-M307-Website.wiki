@@ -1,4 +1,4 @@
-**Hier sind die wichtigsten Infos beschrieben**
+**Hier sind die wichtigsten Dateien abgelegt und Infos beschrieben**
 <br>
 <br>
 W-Fragen Document: [W-Fragen.pdf](https://github.com/danielsimme/M431-M307-Website/files/15051605/W-Fragen.pdf)
