@@ -1,6 +1,17 @@
 **Hier sind die wichtigsten Dateien abgelegt und Infos beschrieben**
 <br>
 <br>
+Kanban Anleitung <br>
+
+**Aufgabe abschliessen / Aufgabe verschieben:** Wenn du eine Aufgabe abgeschlossen hast und zur Überprüfung bereit bist, gehe zum Projekt-Board. Suche die Karte, die die abgeschlossene Aufgabe repräsentiert. Ziehe diese Karte dann in die Spalte "In Testing / Under Review" auf dem Kanban Board.
+
+**Überprüfung abwarten:** Das andere Teammitglied sieht nun die Karte in der Spalte "Zur Überprüfung" und muss diese dann überprüfen
+
+**Überprüfung durchführen:** Das andere Teammitglied überprüft die Aufgabe. Wenn keine Änderungen erforderlich sind, kann das Teammitglied die Karte in die Spalte "Done" ziehen. Wenn Änderungen erforderlich sind, kann das Teammitglied die Karte zurück in die Spalte "To Do" ziehen. und die andere Person zuweisen, diese kriegt dann eine Benachrichtigung, dass sie zugewiesen wurde.
+
+Dieser Vorgang wird solange wiederholt bis alle zufrieden und Anforderungen überprüft sind.
+
+<br>
 W-Fragen Document: [W-Fragen.pdf](https://github.com/danielsimme/M431-M307-Website/files/15051605/W-Fragen.pdf)
 <br>
 Figma:
