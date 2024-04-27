@@ -13,7 +13,7 @@ Dieser Vorgang wird solange wiederholt bis alle zufrieden und Anforderungen übe
 
 <br>
 W-Fragen Document: 
-[W-Fragen.pdf](https://github.com/danielsimme/M431-M307-Website/files/15139201/W-Fragen.pdf)
+https://github.com/danielsimme/dandrew-M431-M307-Website/blob/96daa54fdbc7de5ab5c98ac7d60b361456ce1591/W-Fragen.pdf
 
 
 <br>
