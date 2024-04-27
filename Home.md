@@ -13,7 +13,8 @@ Dieser Vorgang wird solange wiederholt bis alle zufrieden und Anforderungen übe
 
 <br>
 W-Fragen Document: 
-[M307-MMA22aL-TA1-Angst-Simmen.pdf](https://github.com/danielsimme/M431-M307-Website/files/15139189/M307-MMA22aL-TA1-Angst-Simmen.pdf)
+[W-Fragen.pdf](https://github.com/danielsimme/M431-M307-Website/files/15139201/W-Fragen.pdf)
+
 
 <br>
 
