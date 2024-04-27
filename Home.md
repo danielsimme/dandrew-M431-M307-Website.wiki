@@ -1,7 +1,7 @@
 **Hier sind die wichtigsten Dateien abgelegt und Infos beschrieben**
 <br>
 <br>
-Kanban Anleitung <br>
+## Kanban Anleitung <br>
 
 **Aufgabe abschliessen / Aufgabe verschieben:** Wenn du eine Aufgabe abgeschlossen hast und zur Überprüfung bereit bist, gehe zum Projekt-Board. Suche die Karte, die die abgeschlossene Aufgabe repräsentiert. Ziehe diese Karte dann in die Spalte "In Testing / Under Review" auf dem Kanban Board.
 
@@ -11,24 +11,24 @@ Kanban Anleitung <br>
 
 Dieser Vorgang wird solange wiederholt bis alle zufrieden und Anforderungen überprüft sind.
 
-<br>
-W-Fragen Document: 
+***
+
+### W-Fragen Document:
 https://github.com/danielsimme/dandrew-M431-M307-Website/blob/96daa54fdbc7de5ab5c98ac7d60b361456ce1591/W-Fragen.pdf
 
+***
 
-<br>
-
-Figma:
+### Figma:
 https://www.figma.com/file/xSa0SkJf3GWpPvlNHxjHb9/dandrew-Portfolio?type=design&node-id=1669%3A162202&mode=design&t=6WA6Ee3TXgkECcoJ-1
 
-<br>
+***
 
-Webserver Login:
+### Webserver Login:
 https://bbzwinf.ch:8443/smb/web/view
 
-<br>
+***
 
-Website:
+### Website:
 https://dandrew-mma22a.bbzwinf.ch/
 
 
